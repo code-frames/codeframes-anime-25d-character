@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>2.5D character</title>
+  <style>
+    html, body { margin: 0; background: #14181a; color: #dfe6e3; font: 14px system-ui, sans-serif; }
+    #view { display: block; margin: 0 auto; max-width: 100vw; max-height: calc(100vh - 56px); }
+    #bar { display: flex; gap: 12px; align-items: center; padding: 10px 16px; }
+    #bar input[type=range] { flex: 1; }
+    #msg { padding: 24px; white-space: pre-wrap; font-family: ui-monospace, monospace; }
+    .render #bar { display: none; }
+  </style>
+</head>
+<body>
+  <div id="msg">Loading (the clearing scene paints itself once, this can take up to a minute)...</div>
+  <div id="bar" hidden>
+    <button id="play">Pause</button>
+    <input id="scrub" type="range" min="0" value="0" />
+    <span id="time">0.00 s</span>
+  </div>
+  <script type="module" src="./page.ts"></script>
+</body>
+</html>
